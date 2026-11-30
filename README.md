@@ -1,7 +1,5 @@
 # AI-Driven Demand Forecasting System using LSTM
 
-**Live demo:** _add link after deployment_
-
 ## Project Overview
 - Developed an AI-based demand forecasting system using an LSTM network
 - Learns patterns from historical sales, pricing, promotion, weather and seasonality features
